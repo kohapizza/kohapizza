@@ -18,8 +18,9 @@
   --link: #0000ee;
   --visited: #551a8b;
 
-  --ui: 'DotGothic16', 'MS UI Gothic', 'MS PGothic', Tahoma, sans-serif;
-  --body: Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'MS PGothic',
+  --ui: 'Pixelify Sans', 'DotGothic16', 'MS UI Gothic', 'MS PGothic', Tahoma, sans-serif;
+  --num: 'DotGothic16', 'MS UI Gothic', 'MS PGothic', Tahoma, sans-serif;  /* dates, tags, clock */
+  --body: Arial, 'Kosugi Maru', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'MS PGothic',
           'Yu Gothic', Meiryo, sans-serif;
 
   --bar-h: 36px;
@@ -565,3 +566,6 @@ html:not(.js) .taskbar { display: none; }
     to   { transform: none; opacity: 1; }
   }
 }
+
+/* Digits read better in DotGothic16 than in Pixelify Sans */
+.entry-meta, .tagline, .tray { font-family: var(--num); }
