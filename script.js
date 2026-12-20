@@ -103,17 +103,51 @@ document.querySelectorAll('.page').forEach((el, i) => {
 });
 
 // ── Window manager ───────────────────────────────────────────
+// Pick the spot that overlaps the other open windows (and the desktop icons)
+// as little as possible; ties go to the spot nearest the centre.
 function placeWindow(w) {
-  const { el, index } = w;
+  const { el } = w;
   const dw = desk.clientWidth;
   const dh = desk.clientHeight;
   const width = Math.min(Number(el.dataset.w) || 640, dw - 16);
   const height = Math.min(Number(el.dataset.h) || 520, dh - 16);
-  const step = index % 5;
+
+  const obstacles = [];
+  wins.forEach(other => {
+    const o = other.el;
+    if (o === el || !o.classList.contains('is-open') || o.classList.contains('is-min')) return;
+    obstacles.push({ x: o.offsetLeft, y: o.offsetTop, w: o.offsetWidth, h: o.offsetHeight, weight: 1 });
+  });
+  document.querySelectorAll('.desk-icon').forEach(a => {
+    const r = a.getBoundingClientRect();
+    obstacles.push({ x: r.left, y: r.top, w: r.width, h: r.height, weight: 1.5 });
+  });
+
+  const maxX = Math.max(8, dw - width - 8);
+  const maxY = Math.max(8, dh - height - 8);
+  const homeX = (dw - width) / 2;
+  const homeY = Math.min(14, maxY);
+  const STEP = 16;
+  let best = { x: clamp(homeX, 8, maxX), y: homeY, score: Infinity };
+
+  for (let y = 8; y <= maxY; y += STEP) {
+    for (let x = 8; x <= maxX; x += STEP) {
+      let score = 0;
+      for (const o of obstacles) {
+        const ox = Math.min(x + width, o.x + o.w) - Math.max(x, o.x);
+        const oy = Math.min(y + height, o.y + o.h) - Math.max(y, o.y);
+        if (ox > 0 && oy > 0) score += ox * oy * o.weight;
+      }
+      // Small pull toward the centre so an empty desktop still opens in the middle
+      score += (Math.abs(x - homeX) + Math.abs(y - homeY)) * 0.5;
+      if (score < best.score) best = { x, y, score };
+    }
+  }
+
   el.style.width = width + 'px';
   el.style.height = height + 'px';
-  el.style.left = clamp((dw - width) / 2 + step * 34, 8, Math.max(8, dw - width - 8)) + 'px';
-  el.style.top = clamp(14 + step * 26, 8, Math.max(8, dh - height - 8)) + 'px';
+  el.style.left = best.x + 'px';
+  el.style.top = best.y + 'px';
   w.placed = true;
 }
 
@@ -166,6 +200,7 @@ function closeWindow(id) {
   const w = wins.get(id);
   w.el.classList.remove('is-open', 'is-min', 'is-max');
   w.task.hidden = true;
+  w.placed = false;   // find a fresh free spot the next time it opens
   // Stop any video that is still playing inside the closed window
   w.el.querySelectorAll('iframe').forEach(f => { f.src = f.src; });
   focusTopmost();
