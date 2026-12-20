@@ -44,60 +44,36 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=29">
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Kosugi+Maru&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=35">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
     <a href="#home" class="skip-link">Skip to content</a>
 
-    <!-- Mobile top bar -->
-    <div class="mobilebar">
-      <a href="#home" class="mobilebar-name" data-nav>Koharu&nbsp;Saeki</a>
-      <button class="responsive_btn" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu">☰</button>
-    </div>
-
-    <!-- Fixed left sidebar -->
-    <aside class="sidebar">
-      <div class="sidebar-inner">
-        <a href="#home" class="brand" data-nav>
-          <span class="brand-name">Koharu Saeki</span>
-        </a>
-
-        <nav id="site-nav" class="site-nav" aria-label="Sections">
-          <ul>
-            <li><a href="#home" data-nav>Home</a></li>
-            <li><a href="#skill" data-nav>Skill</a></li>
-            <li><a href="#research" data-nav>Research</a></li>
-            <li><a href="#education" data-nav>Education</a></li>
-            <li><a href="#experience" data-nav>Experience</a></li>
-            <li><a href="#activity" data-nav>Activities</a></li>
-            <li><a href="#articles" data-nav>Articles</a></li>
-            <li><a href="#drums" data-nav>🥁 Drums</a></li>
-          </ul>
-        </nav>
-
-        <ul class="socials">
-          <li><a href="https://www.linkedin.com/in/koharu-saeki/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a></li>
-          <li><a href="https://github.com/kohapizza" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-          </a></li>
-        </ul>
-
-        <span class="contact-email">saeki.koharu[at]is.ocha.ac.jp</span>
-
-      </div>
-    </aside>
+    <!-- Desktop icons -->
+    <nav class="desktop-icons" aria-label="Sections">
+      <ul>
+        <li><a href="#home" class="desk-icon"><img class="ico" src="images/icons/notepad.png" alt="" width="40" height="40"><span>Home</span></a></li>
+        <li><a href="#skill" class="desk-icon"><img class="ico" src="images/icons/computer.png" alt="" width="40" height="40"><span>Skill</span></a></li>
+        <li><a href="#research" class="desk-icon"><img class="ico" src="images/icons/folder.png" alt="" width="40" height="40"><span>Research</span></a></li>
+        <li><a href="#education" class="desk-icon"><img class="ico" src="images/icons/cap.png" alt="" width="40" height="40"><span>Education</span></a></li>
+        <li><a href="#experience" class="desk-icon"><img class="ico" src="images/icons/briefcase.png" alt="" width="40" height="40"><span>Experience</span></a></li>
+        <li><a href="#activity" class="desk-icon"><img class="ico" src="images/icons/star.png" alt="" width="40" height="40"><span>Activities</span></a></li>
+        <li><a href="#articles" class="desk-icon"><img class="ico" src="images/icons/doc.png" alt="" width="40" height="40"><span>Articles</span></a></li>
+        <li><a href="#drums" class="desk-icon"><img class="ico" src="images/icons/drum.png" alt="" width="40" height="40"><span>Drums</span></a></li>
+        <li><a href="#contact" class="desk-icon"><img class="ico" src="images/icons/mail.png" alt="" width="40" height="40"><span>Contact</span></a></li>
+      </ul>
+    </nav>
 
     <main id="main">
       <!-- HOME -->
-      <section id="home" class="page hero">
+      <section id="home" class="page hero" data-title="about_me.txt - Notepad" data-icon="notepad" data-w="540" data-h="620">
         <div class="hero-photo">
           <img src="images/profile.jpg" alt="Koharu Saeki" width="440" height="440">
         </div>
         <p class="hero-headline">
-          <span class="hero-greeting">Hello, my name is</span>Koharu Saeki.
+          <span class="hero-greeting">Hello, my name is</span>Koharu Saeki ⭐︎
         </p>
         <p class="hero-lead">
           A second-year master's student in Computer Science at <a href="https://www.ocha.ac.jp/index.html">Ochanomizu University</a> (<a href="https://bekkilab.notion.site/Bekkilab-Official-Website-6892e2a7d9fd4cf388f415986eefc2e2">Bekki Lab</a>), researching computational linguistics — a software engineer, and a drummer who loves Jazz, Soul, Hiphop, Pops, Funk and Rock 👩‍💻🥁
@@ -105,7 +81,7 @@
       </section>
 
       <!-- SKILL -->
-      <section id="skill" class="page">
+      <section id="skill" class="page" data-title="Skill Properties" data-icon="computer" data-w="460" data-h="210">
         <header class="section-head">
           <h2>Skill</h2>
         </header>
@@ -124,7 +100,7 @@
       </section>
 
       <!-- RESEARCH -->
-      <section id="research" class="page">
+      <section id="research" class="page" data-title="C:\Research" data-icon="folder" data-w="720" data-h="560">
         <header class="section-head">
           <h2>Research</h2>
         </header>
@@ -171,7 +147,7 @@
       </section>
 
       <!-- EDUCATION -->
-      <section id="education" class="page">
+      <section id="education" class="page" data-title="Education" data-icon="cap" data-w="620" data-h="460">
         <header class="section-head">
           <h2>Education</h2>
         </header>
@@ -207,7 +183,7 @@
       </section>
 
       <!-- EXPERIENCE -->
-      <section id="experience" class="page">
+      <section id="experience" class="page" data-title="Experience" data-icon="briefcase" data-w="660" data-h="560">
         <header class="section-head">
           <h2>Experience</h2>
         </header>
@@ -282,7 +258,7 @@
       </section>
 
       <!-- OTHER ACTIVITIES -->
-      <section id="activity" class="page">
+      <section id="activity" class="page" data-title="Other Activities" data-icon="star" data-w="660" data-h="520">
         <header class="section-head">
           <h2>Other Activities</h2>
         </header>
@@ -333,7 +309,7 @@
       </section>
 
       <!-- ARTICLES -->
-      <section id="articles" class="page">
+      <section id="articles" class="page" data-title="Articles - Explorer" data-icon="doc" data-w="720" data-h="560">
         <header class="section-head">
           <h2>Articles</h2>
         </header>
@@ -400,7 +376,7 @@
       </section>
 
       <!-- DRUMS -->
-      <section id="drums" class="page">
+      <section id="drums" class="page" data-title="Drums - Media Player" data-icon="drum" data-w="640" data-h="600">
         <header class="section-head">
           <h2>Drums</h2>
         </header>
@@ -431,8 +407,61 @@
           <p class="copyright">© 2025 Koharu Saeki — All Rights Reserved.</p>
         </footer>
       </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="page" data-title="Contact" data-icon="mail" data-w="440" data-h="250">
+        <header class="section-head">
+          <h2>Contact</h2>
+        </header>
+        <div class="section-body">
+          <dl class="skill-grid">
+            <div class="skill-row">
+              <dt>E-mail</dt>
+              <dd><span class="contact-email">saeki.koharu[at]is.ocha.ac.jp</span></dd>
+            </div>
+            <div class="skill-row">
+              <dt>LinkedIn</dt>
+              <dd><a href="https://www.linkedin.com/in/koharu-saeki/" target="_blank" rel="noopener noreferrer">koharu-saeki ↗</a></dd>
+            </div>
+            <div class="skill-row">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/kohapizza" target="_blank" rel="noopener noreferrer">kohapizza ↗</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
     </main>
 
-    <script src="script.js"></script>
+    <!-- Start menu -->
+    <div id="start-menu" class="start-menu" hidden>
+      <div class="start-side" aria-hidden="true"><span>kohapizza<b>98</b></span></div>
+      <ul>
+          <li><a href="#home"><img class="ico" src="images/icons/notepad.png" alt="" width="40" height="40"><span>Home</span></a></li>
+          <li><a href="#skill"><img class="ico" src="images/icons/computer.png" alt="" width="40" height="40"><span>Skill</span></a></li>
+          <li><a href="#research"><img class="ico" src="images/icons/folder.png" alt="" width="40" height="40"><span>Research</span></a></li>
+          <li><a href="#education"><img class="ico" src="images/icons/cap.png" alt="" width="40" height="40"><span>Education</span></a></li>
+          <li><a href="#experience"><img class="ico" src="images/icons/briefcase.png" alt="" width="40" height="40"><span>Experience</span></a></li>
+          <li><a href="#activity"><img class="ico" src="images/icons/star.png" alt="" width="40" height="40"><span>Activities</span></a></li>
+          <li><a href="#articles"><img class="ico" src="images/icons/doc.png" alt="" width="40" height="40"><span>Articles</span></a></li>
+          <li><a href="#drums"><img class="ico" src="images/icons/drum.png" alt="" width="40" height="40"><span>Drums</span></a></li>
+          <li><a href="#contact"><img class="ico" src="images/icons/mail.png" alt="" width="40" height="40"><span>Contact</span></a></li>
+          <li class="sep" role="separator"></li>
+          <li><a href="https://www.linkedin.com/in/koharu-saeki/" target="_blank" rel="noopener noreferrer"><img class="ico" src="images/icons/globe.png" alt="" width="40" height="40"><span>LinkedIn</span></a></li>
+          <li><a href="https://github.com/kohapizza" target="_blank" rel="noopener noreferrer"><img class="ico" src="images/icons/globe.png" alt="" width="40" height="40"><span>GitHub</span></a></li>
+          <li class="sep" role="separator"></li>
+          <li><button type="button" id="shutdown-btn"><img class="ico" src="images/icons/power.png" alt="" width="40" height="40"><span>Shut Down...</span></button></li>
+      </ul>
+    </div>
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+      <button type="button" id="start-btn" class="start-btn" aria-controls="start-menu" aria-expanded="false"><img class="ico" src="images/icons/heart.png" alt="" width="40" height="40"><b>Start</b></button>
+      <div class="tasks" id="tasks"></div>
+      <div class="tray"><span id="clock">--:--</span></div>
+    </div>
+
+    <div id="shutdown" class="shutdown" hidden><p>It's now safe to turn off<br>your computer.</p><small>(click anywhere to come back)</small></div>
+
+    <script src="script.js?v=31"></script>
 </body>
 </html>
